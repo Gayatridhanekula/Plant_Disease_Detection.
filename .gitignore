@@ -1,0 +1,11 @@
+data/archive/
+uploads/*
+!uploads/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
